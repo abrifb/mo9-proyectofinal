@@ -1,0 +1,36 @@
+{
+  "name": "proyecto-final-bootcamp",
+  "version": "1.0.0",
+  "description": "Base de backend profesional para un ecommerce con Node.js, Express y PostgreSQL.",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js",
+    "start:prod": "NODE_ENV=production node src/server.js",
+    "check": "node -e \"require('./src/app'); console.log('Aplicacion cargada correctamente')\""
+  },
+  "keywords": [
+    "node",
+    "express",
+    "postgresql",
+    "ecommerce",
+    "bootcamp"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "express-handlebars": "^8.0.1",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "morgan": "^1.10.0",
+    "pg": "^8.13.1",
+    "resend": "^4.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.7"
+  }
+}

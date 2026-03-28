@@ -1,0 +1,30 @@
+<section class="auth-shell">
+  <div class="container py-5">
+    <div class="row justify-content-center">
+      <div class="col-lg-5">
+        <div class="auth-card">
+          <span class="eyebrow">Acceso</span>
+          <h1 class="h2 mb-3">Inicia sesion</h1>
+          <p class="text-body-secondary">
+            Esta vista usa fetch hacia la API de autenticacion y guarda el JWT en `localStorage`.
+          </p>
+          <div id="authAlert"></div>
+          <form id="loginForm" class="d-grid gap-3">
+            <div>
+              <label class="form-label" for="loginEmail">Correo</label>
+              <input id="loginEmail" name="email" type="email" class="form-control" required />
+            </div>
+            <div>
+              <label class="form-label" for="loginPassword">Contrasena</label>
+              <input id="loginPassword" name="password" type="password" class="form-control" required />
+            </div>
+            <button class="btn btn-accent" type="submit">Ingresar</button>
+          </form>
+          <p class="mt-3 mb-0 small">
+            Aun no tienes cuenta? <a href="/registro">Registrate aqui</a>.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

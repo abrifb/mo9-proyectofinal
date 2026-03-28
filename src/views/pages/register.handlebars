@@ -1,0 +1,40 @@
+<section class="auth-shell">
+  <div class="container py-5">
+    <div class="row justify-content-center">
+      <div class="col-lg-6">
+        <div class="auth-card">
+          <span class="eyebrow">Registro</span>
+          <h1 class="h2 mb-3">Crea tu cuenta</h1>
+          <p class="text-body-secondary">
+            El registro crea usuario cliente y devuelve el token de verificacion en desarrollo para ensayar el flujo completo.
+          </p>
+          <div id="authAlert"></div>
+          <form id="registerForm" class="row g-3">
+            <div class="col-md-6">
+              <label class="form-label" for="registerName">Nombre</label>
+              <input id="registerName" name="nombre" class="form-control" required />
+            </div>
+            <div class="col-md-6">
+              <label class="form-label" for="registerLastName">Apellido</label>
+              <input id="registerLastName" name="apellido" class="form-control" required />
+            </div>
+            <div class="col-12">
+              <label class="form-label" for="registerEmail">Correo</label>
+              <input id="registerEmail" name="email" type="email" class="form-control" required />
+            </div>
+            <div class="col-12">
+              <label class="form-label" for="registerPassword">Contrasena</label>
+              <input id="registerPassword" name="password" type="password" class="form-control" required />
+            </div>
+            <div class="col-12">
+              <button class="btn btn-accent" type="submit">Crear cuenta</button>
+            </div>
+          </form>
+          <p class="mt-3 mb-0 small">
+            Ya tienes cuenta? <a href="/login">Inicia sesion</a>.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
